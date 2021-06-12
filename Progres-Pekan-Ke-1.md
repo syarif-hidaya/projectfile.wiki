@@ -1,5 +1,3 @@
-Personal Project matakuliah teknologi web lanjut.
-
 Minggu pertama :
 -	mencari referensi project
 -	penentuan project yang akan dibuat
